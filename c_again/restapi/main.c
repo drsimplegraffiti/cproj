@@ -78,7 +78,8 @@ static void handle_get_users(struct mg_connection *c) {
 
     while (sqlite3_step(stmt) == SQLITE_ROW) {
         cJSON *user = cJSON_CreateObject();
-        if (user == NULL) break;
+        if (user == NULL)
+            break;
         cJSON_AddNumberToObject(user, "id", sqlite3_column_int(stmt, 0));
         cJSON_AddStringToObject(user, "name",
                                 (const char *)sqlite3_column_text(stmt, 1));
@@ -149,7 +150,8 @@ static void handle_create_user(struct mg_connection *c,
 
 // HTTP Event Router
 static void fn(struct mg_connection *c, int ev, void *ev_data) {
-    if (ev != MG_EV_HTTP_MSG) return;
+    if (ev != MG_EV_HTTP_MSG)
+        return;
 
     struct mg_http_message *hm = (struct mg_http_message *)ev_data;
 
@@ -192,3 +194,5 @@ int main(void) {
     sqlite3_close(db);
     return 0;
 }
+
+// curl -X POST http://localhost:8000/users -d '{"name":"Ada"}'
