@@ -21,16 +21,20 @@ https://en.cppreference.com/w/c
 Has every C function with signature, description, parameters, return value, and examples. Just search fgets in the search bar.
 
 3. man pages inside Neovim directly
+```bash
 :Man fgets
 :Man 3 fgets
 :Man 3 printf
 
+```
 4. GNU C Library docs
 https://www.gnu.org/software/libc/manual/html_node/
 More detailed than man pages, explains behaviour edge cases.
 
 find /usr/include -name "unistd.h"
+```bash
 :e /usr/include/unistd.h
+```
 
 5. :Man intro
 6. For keywords
@@ -86,7 +90,10 @@ gcc -Wall -Wextra -std=c2x -pedantic sandbox_02.c -o main                       
 ### void functions
 Means functions accepts no argument
 ```c
+#include <stdio.h>
+
 int main(void){
+    printf("hello world\n");
     return 0;
 }
 ```

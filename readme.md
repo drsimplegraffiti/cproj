@@ -30,6 +30,7 @@ int multiply(int a, int b);
 ```
 
 ### in math_utils.c
+
 ```go
 #include "math_utils.h"
 
@@ -47,6 +48,7 @@ int multiply(int a, int b) {
 ```
 
 ### Then in main.c
+
 ```go
 #include <stdio.h>
 #include "math_utils.h"  // Import declarations
@@ -63,6 +65,22 @@ int main(void) {
 ```
 
 #### compilation
+
 ```go
 gcc main.c math_utils.c -o program
 ```
+
+```c
+#include <stdio.h>
+
+int main(void) {
+    int x = 3, y = 4;
+
+printf("x is %d\n");
+
+    return 0;
+}
+
+```
+
+

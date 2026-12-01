@@ -19,4 +19,4 @@ int main() {
 int shared = 50; // Definition of the variable
                  //
 /* Compile both files together, like in the Organize Code chapter: */
-/* gcc main.c data.c - o program */
+/* gcc main.c data.c -O -o program */
