@@ -1,0 +1,30 @@
+!_TAG_FILE_FORMAT	2	/extended format; --format=1 will not append ;" to lines/
+!_TAG_FILE_SORTED	1	/0=unsorted, 1=sorted, 2=foldcase/
+!_TAG_OUTPUT_EXCMD	mixed	/number, pattern, mixed, or combineV2/
+!_TAG_OUTPUT_FILESEP	slash	/slash or backslash/
+!_TAG_OUTPUT_MODE	u-ctags	/u-ctags or e-ctags/
+!_TAG_PATTERN_LENGTH_LIMIT	96	/0 for no limit/
+!_TAG_PROC_CWD	/home/xybug/Downloads/cprog/socketbeej/	//
+!_TAG_PROGRAM_AUTHOR	Universal Ctags Team	//
+!_TAG_PROGRAM_NAME	Universal Ctags	/Derived from Exuberant Ctags/
+!_TAG_PROGRAM_URL	https://ctags.io/	/official site/
+!_TAG_PROGRAM_VERSION	5.9.0	//
+BACKLOG	server.c	/^#define BACKLOG /;"	d	file:
+Foo	main.c	/^} Foo;$/;"	t	typeref:struct:__anon0d38083b0108	file:
+MAXDATASIZE	client.c	/^#define MAXDATASIZE /;"	d	file:
+PORT	client.c	/^#define PORT /;"	d	file:
+PORT	server.c	/^#define PORT /;"	d	file:
+SUCCESS	main.c	/^#define SUCCESS /;"	d	file:
+__anon0d38083b0108	main.c	/^typedef struct {$/;"	s	file:
+a	main.c	/^    int a;$/;"	m	struct:__anon0d38083b0108	typeref:typename:int	file:
+b	main.c	/^    int b;$/;"	m	struct:__anon0d38083b0108	typeref:typename:int	file:
+clean	Makefile	/^clean:$/;"	t
+get_in_addr	client.c	/^void *get_in_addr(struct sockaddr *sa) {$/;"	f	typeref:typename:void *
+get_in_addr	server.c	/^void *get_in_addr(struct sockaddr *sa) {$/;"	f	typeref:typename:void *
+greet	main.c	/^void greet(const char *name) { printf("hello world: %s\\n", name); }$/;"	f	typeref:typename:void
+main	Makefile	/^main: main.c$/;"	t
+main	client.c	/^int main(int argc, char *argv[]) {$/;"	f	typeref:typename:int
+main	main.c	/^int main() {$/;"	f	typeref:typename:int
+main	server.c	/^int main(void) {$/;"	f	typeref:typename:int
+run	Makefile	/^run: main$/;"	t
+sigchld_handler	server.c	/^void sigchld_handler(int s) {$/;"	f	typeref:typename:void
