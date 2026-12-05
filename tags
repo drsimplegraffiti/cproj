@@ -23248,7 +23248,7 @@ __anon0c9aa8340203	gdb_udemy/lv/lv_port_linux/lvgl/include/lvgl/widgets/lv_slide
 __anon0d38083b0108	main.c	/^typedef struct {$/;"	s	file:
 __anon0d38083b0203	main.c	/^typedef enum { TYPE_INT, TYPE_FLOAT } Type;$/;"	g	file:
 __anon0d38083b0308	main.c	/^typedef struct {$/;"	s	file:
-__anon0d38083b040a	main.c	/^  union {$/;"	u	struct:__anon0d38083b0308	file:
+__anon0d38083b040a	main.c	/^    union {$/;"	u	struct:__anon0d38083b0308	file:
 __anon0d38083b0503	main.c	/^typedef enum { POSITION_LOW = 0, POSITION_MID = 1, POSITION_HIGH = 2 } Position;$/;"	g	file:
 __anon0d38083b0603	main.c	/^typedef enum { ERR_OK = 0, ERR_NULL_POINTER, ERR_NEGATIVE_INPUT } ErrorCode;$/;"	g	file:
 __anon0e5368d10108	gdb_udemy/lv/lv_port_linux/lvgl/include/lvgl/drivers/display/lv_draw_eve_target.h	/^typedef struct {$/;"	s
@@ -25523,7 +25523,7 @@ a	gdb_udemy/lv/lv_port_linux/lvgl/src/libs/thorvg/thorvg.h	/^        uint8_t a; 
 a	gdb_udemy/lv/lv_port_linux/lvgl/src/libs/thorvg/thorvg_capi.h	/^    uint8_t a;    \/**< The alpha channel value in the range [0 ~ 255], where 0 is completely tr/;"	m	struct:__anond6161f820c08	typeref:typename:uint8_t
 a	gdb_udemy/lv/lv_port_linux/lvgl/src/libs/thorvg/tvgSwCommon.h	/^        float invA, a;$/;"	m	struct:SwFill::SwRadial	typeref:typename:float
 a	gdb_udemy/lv/lv_port_linux/lvgl/src/libs/vg_lite_driver/VGLite/vg_lite_image.c	/^    float                 a;$/;"	m	struct:__anonfbc9d3080108	typeref:typename:float	file:
-a	main.c	/^  i8 a;$/;"	m	struct:__anon0d38083b0108	typeref:typename:i8	file:
+a	main.c	/^    i8 a;$/;"	m	struct:__anon0d38083b0108	typeref:typename:i8	file:
 a	notes/dividingbyzeroexception.c	/^  float a = 10, b = 0;$/;"	v	typeref:typename:float
 a	notes/enum.c	/^enum enm { a = 3, b = 2, c };$/;"	e	enum:enm	file:
 a	notes/nestedstrcut.c	/^  int a;$/;"	m	struct:parent	typeref:typename:int	file:
@@ -26603,7 +26603,7 @@ b	gdb_udemy/lv/lv_port_linux/lvgl/src/libs/thorvg/thorvg.h	/^        uint8_t b; 
 b	gdb_udemy/lv/lv_port_linux/lvgl/src/libs/thorvg/thorvg_capi.h	/^    uint8_t b;    \/**< The blue color channel value in the range [0 ~ 255]. *\/$/;"	m	struct:__anond6161f820c08	typeref:typename:uint8_t
 b	gdb_udemy/lv/lv_port_linux/lvgl/src/libs/thorvg/tvgSvgLoaderCommon.h	/^    uint8_t b;$/;"	m	struct:SvgColor	typeref:typename:uint8_t
 b	gdb_udemy/lv/lv_port_linux/lvgl/src/libs/vg_lite_driver/VGLite/vg_lite_image.c	/^    float                 b;$/;"	m	struct:__anonfbc9d3080108	typeref:typename:float	file:
-b	main.c	/^  i16 b;$/;"	m	struct:__anon0d38083b0108	typeref:typename:i16	file:
+b	main.c	/^    i16 b;$/;"	m	struct:__anon0d38083b0108	typeref:typename:i16	file:
 b	notes/dividingbyzeroexception.c	/^  float a = 10, b = 0;$/;"	v	typeref:typename:float
 b	notes/enum.c	/^enum enm { a = 3, b = 2, c };$/;"	e	enum:enm	file:
 b	notes/nestedstrcut.c	/^  struct child b;$/;"	m	struct:parent	typeref:struct:child	file:
@@ -30981,8 +30981,8 @@ f	gdb_udemy/lv/lv_port_linux/lvgl/src/libs/bmp/lv_bmp.c	/^    lv_fs_file_t f;$/;
 f	gdb_udemy/lv/lv_port_linux/lvgl/src/libs/thorvg/rapidjson/document.h	/^        Flag f;$/;"	m	union:GenericValue::Data	typeref:typename:Flag
 f	gdb_udemy/lv/lv_port_linux/lvgl/src/libs/thorvg/rapidjson/internal/diyfp.h	/^    uint64_t f;$/;"	m	struct:internal::DiyFp	typeref:typename:uint64_t
 f	gdb_udemy/lv/lv_port_linux/lvgl/tests/unity/unity.c	/^    float f;$/;"	m	union:__anon1ba88dd1010a	typeref:typename:float	file:
-f	main.c	/^    float f;$/;"	m	union:__anon0d38083b0308::__anon0d38083b040a	typeref:typename:float	file:
-f	main.c	/^  float f;$/;"	m	union:Data	typeref:typename:float	file:
+f	main.c	/^        float f;$/;"	m	union:__anon0d38083b0308::__anon0d38083b040a	typeref:typename:float	file:
+f	main.c	/^    float f;$/;"	m	union:Data	typeref:typename:float	file:
 f	sandlernora_compiler/writing-a-c-compiler-tests/tests/chapter_10/invalid_declarations/redefine_param_as_identifier_with_linkage.c	/^int f(int i) {$/;"	f	typeref:typename:int
 f	sandlernora_compiler/writing-a-c-compiler-tests/tests/chapter_10/invalid_parse/extern_param.c	/^int f(extern int i) {$/;"	f	typeref:typename:int
 f	sandlernora_compiler/writing-a-c-compiler-tests/tests/chapter_10/invalid_parse/static_param.c	/^int f(static int i) {$/;"	f	typeref:typename:int
@@ -39392,8 +39392,8 @@ i	gdb_udemy/lv/lv_port_linux/lvgl/src/draw/vg_lite/lv_vg_lite_math.c	/^        i
 i	gdb_udemy/lv/lv_port_linux/lvgl/src/libs/thorvg/rapidjson/document.h	/^            int i;$/;"	m	struct:GenericValue::Number::I	typeref:typename:int
 i	gdb_udemy/lv/lv_port_linux/lvgl/src/libs/thorvg/rapidjson/document.h	/^        }i;$/;"	m	union:GenericValue::Number	typeref:struct:GenericValue::Number::I
 i	gdb_udemy/lv/lv_port_linux/lvgl/src/libs/thorvg/rapidjson/schema.h	/^            int64_t i;$/;"	m	union:internal::Hasher::Number::U	typeref:typename:int64_t
-i	main.c	/^    int i;$/;"	m	union:__anon0d38083b0308::__anon0d38083b040a	typeref:typename:int	file:
-i	main.c	/^  int i;$/;"	m	union:Data	typeref:typename:int	file:
+i	main.c	/^        int i;$/;"	m	union:__anon0d38083b0308::__anon0d38083b040a	typeref:typename:int	file:
+i	main.c	/^    int i;$/;"	m	union:Data	typeref:typename:int	file:
 i	sandlernora_compiler/writing-a-c-compiler-tests/tests/chapter_10/invalid_declarations/local_var_follows_extern.c	/^int i = 10;$/;"	v	typeref:typename:int
 i	sandlernora_compiler/writing-a-c-compiler-tests/tests/chapter_10/valid/extra_credit/increment_global_vars.c	/^int i = 0;$/;"	v	typeref:typename:int
 i	sandlernora_compiler/writing-a-c-compiler-tests/tests/chapter_10/valid/shadow_static_local_var.c	/^int i;$/;"	v	typeref:typename:int
@@ -61873,7 +61873,7 @@ type	gdb_udemy/lv/lv_port_linux/lvgl/src/widgets/arc/lv_arc_private.h	/^    uint
 type	gdb_udemy/lv/lv_port_linux/lvgl/src/widgets/chart/lv_chart_private.h	/^    lv_chart_type_t type  : 4;  \/**< Chart type *\/$/;"	m	struct:_lv_chart_t	typeref:typename:lv_chart_type_t:4
 type	gdb_udemy/lv/lv_port_linux/lvgl/tests/src/test_cases/libs/test_freetype_outline.c	/^    lv_freetype_outline_type_t type;$/;"	m	struct:__anon248ec19f0108	typeref:typename:lv_freetype_outline_type_t	file:
 type	gdb_udemy/lv/lv_port_linux/src/lib/backends.h	/^    backend_type_t type;$/;"	m	struct:__anon1401ac670508	typeref:typename:backend_type_t
-type	main.c	/^  Type type;$/;"	m	struct:__anon0d38083b0308	typeref:typename:Type	file:
+type	main.c	/^    Type type;$/;"	m	struct:__anon0d38083b0308	typeref:typename:Type	file:
 type_	gdb_udemy/lv/lv_port_linux/lvgl/src/libs/thorvg/rapidjson/encodedstream.h	/^    UTFType type_;$/;"	m	class:AutoUTFInputStream	typeref:typename:UTFType
 type_	gdb_udemy/lv/lv_port_linux/lvgl/src/libs/thorvg/rapidjson/encodedstream.h	/^    UTFType type_;$/;"	m	class:AutoUTFOutputStream	typeref:typename:UTFType
 type_	gdb_udemy/lv/lv_port_linux/lvgl/src/libs/thorvg/rapidjson/schema.h	/^    unsigned type_; \/\/ bitmask of kSchemaType$/;"	m	class:internal::Schema	typeref:typename:unsigned
@@ -62619,7 +62619,7 @@ value	gdb_udemy/lv/lv_port_linux/lvgl/src/widgets/arc/lv_arc_private.h	/^    int
 value	gdb_udemy/lv/lv_port_linux/lvgl/src/widgets/scale/lv_scale_private.h	/^    int32_t value;$/;"	m	struct:__anon2694836a0108	typeref:typename:int32_t
 value	gdb_udemy/lv/lv_port_linux/lvgl/src/widgets/spinbox/lv_spinbox_private.h	/^    int32_t value;$/;"	m	struct:_lv_spinbox_t	typeref:typename:int32_t
 value	gdb_udemy/lv/lv_port_linux/lvgl/tests/src/test_cases/test_rb.c	/^    int32_t value;$/;"	m	struct:__anon9a12fab70108	typeref:typename:int32_t	file:
-value	main.c	/^  } value;$/;"	m	struct:__anon0d38083b0308	typeref:union:__anon0d38083b0308::__anon0d38083b040a	file:
+value	main.c	/^    } value;$/;"	m	struct:__anon0d38083b0308	typeref:union:__anon0d38083b0308::__anon0d38083b040a	file:
 valueCount	gdb_udemy/lv/lv_port_linux/lvgl/src/libs/thorvg/rapidjson/writer.h	/^        size_t valueCount;  \/\/!< number of values in this level$/;"	m	struct:Writer::Level	typeref:typename:size_t
 valuePatternValidatorType	gdb_udemy/lv/lv_port_linux/lvgl/src/libs/thorvg/rapidjson/schema.h	/^    PatternValidatorType valuePatternValidatorType;$/;"	m	struct:internal::SchemaValidationContext	typeref:typename:PatternValidatorType
 valueSchema	gdb_udemy/lv/lv_port_linux/lvgl/src/libs/thorvg/rapidjson/schema.h	/^    const SchemaType* valueSchema;$/;"	m	struct:internal::SchemaValidationContext	typeref:typename:const SchemaType *
@@ -63930,7 +63930,7 @@ x	gdb_udemy/lv/lv_port_linux/lvgl/src/libs/vg_lite_driver/inc/vg_lite.h	/^    vg
 x	gdb_udemy/lv/lv_port_linux/lvgl/src/libs/vg_lite_driver/inc/vg_lite.h	/^    vg_lite_float_t x;$/;"	m	struct:vg_lite_path_point	typeref:typename:vg_lite_float_t
 x	gdb_udemy/lv/lv_port_linux/lvgl/src/libs/vg_lite_driver/inc/vg_lite.h	/^    vg_lite_int32_t x;                      \/*! Left coordinate of rectangle. *\/$/;"	m	struct:vg_lite_rectangle	typeref:typename:vg_lite_int32_t
 x	gdb_udemy/lv/lv_port_linux/lvgl/src/libs/vg_lite_driver/inc/vg_lite.h	/^    vg_lite_int32_t x;$/;"	m	struct:vg_lite_point	typeref:typename:vg_lite_int32_t
-x	main.c	/^  f32 x;$/;"	m	struct:vec2f	typeref:typename:f32	file:
+x	main.c	/^    f32 x;$/;"	m	struct:vec2f	typeref:typename:f32	file:
 x	notes/nestedstrcut.c	/^  int x;$/;"	m	struct:child	typeref:typename:int	file:
 x	notes/struct.c	/^  int x; \/\/ x is a member of the struct$/;"	m	struct:A	typeref:typename:int	file:
 x	notes/structtofunc.c	/^  int x;$/;"	m	struct:A	typeref:typename:int	file:
@@ -64307,7 +64307,7 @@ y	gdb_udemy/lv/lv_port_linux/lvgl/src/libs/vg_lite_driver/inc/vg_lite.h	/^    vg
 y	gdb_udemy/lv/lv_port_linux/lvgl/src/libs/vg_lite_driver/inc/vg_lite.h	/^    vg_lite_float_t y;$/;"	m	struct:vg_lite_path_point	typeref:typename:vg_lite_float_t
 y	gdb_udemy/lv/lv_port_linux/lvgl/src/libs/vg_lite_driver/inc/vg_lite.h	/^    vg_lite_int32_t y;                      \/*! Top coordinate of rectangle. *\/$/;"	m	struct:vg_lite_rectangle	typeref:typename:vg_lite_int32_t
 y	gdb_udemy/lv/lv_port_linux/lvgl/src/libs/vg_lite_driver/inc/vg_lite.h	/^    vg_lite_int32_t y;$/;"	m	struct:vg_lite_point	typeref:typename:vg_lite_int32_t
-y	main.c	/^  f64 y;$/;"	m	struct:vec2f	typeref:typename:f64	file:
+y	main.c	/^    f64 y;$/;"	m	struct:vec2f	typeref:typename:f64	file:
 y	notes/structurepointer.c	/^  int x, y;$/;"	m	struct:Point	typeref:typename:int	file:
 y	notes/union.c	/^  char y;$/;"	m	union:A	typeref:typename:char	file:
 y	notes/union.c	/^  char y;$/;"	m	union:B	typeref:typename:char	file:
