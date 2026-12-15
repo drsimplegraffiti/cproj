@@ -1,0 +1,142 @@
+!_TAG_FILE_FORMAT	2	/extended format; --format=1 will not append ;" to lines/
+!_TAG_FILE_SORTED	1	/0=unsorted, 1=sorted, 2=foldcase/
+!_TAG_OUTPUT_EXCMD	mixed	/number, pattern, mixed, or combineV2/
+!_TAG_OUTPUT_FILESEP	slash	/slash or backslash/
+!_TAG_OUTPUT_MODE	u-ctags	/u-ctags or e-ctags/
+!_TAG_PATTERN_LENGTH_LIMIT	96	/0 for no limit/
+!_TAG_PROC_CWD	/home/xybug/Downloads/cprog/mikeshah/	//
+!_TAG_PROGRAM_AUTHOR	Universal Ctags Team	//
+!_TAG_PROGRAM_NAME	Universal Ctags	/Derived from Exuberant Ctags/
+!_TAG_PROGRAM_URL	https://ctags.io/	/official site/
+!_TAG_PROGRAM_VERSION	5.9.0	//
+Add	day2_header_sourcefile/vector.c	/^void Add(vector_h *out, const vector_h *in) {$/;"	f	typeref:typename:void
+AppendToLinkedList	day4_singlelinkedlist/linkedlist.c	/^void AppendToLinkedList(linkedlist_t *list, int data) {$/;"	f	typeref:typename:void
+CreateLinkedList	day4_singlelinkedlist/linkedlist.c	/^linkedlist_t *CreateLinkedList() {$/;"	f	typeref:typename:linkedlist_t *
+CreateLinkedListOfFiveItems	day4_singlelinkedlist/linkedlist.c	/^linkedlist_t *CreateLinkedListOfFiveItems() {$/;"	f	typeref:typename:linkedlist_t *
+FreeLinkedList	day4_singlelinkedlist/linkedlist.c	/^void FreeLinkedList(linkedlist_t *list) {$/;"	f	typeref:typename:void
+Get_array_t	day9_oopC/main.c	/^int Get_array_t(const array_t *self, size_t index) {$/;"	f	typeref:typename:int
+LINKED_LIST_H	day4_singlelinkedlist/linkedlist.h	/^#define LINKED_LIST_H /;"	d
+MYMATH2_H	day16_static_dynamic_lib/include/mymath2.h	/^#define MYMATH2_H$/;"	d
+MYMATH_H	day16_static_dynamic_lib/include/mymath.h	/^#define MYMATH_H$/;"	d
+PrintLinkedList	day4_singlelinkedlist/linkedlist.c	/^void PrintLinkedList(linkedlist_t *list) {$/;"	f	typeref:typename:void
+Set_array_t	day9_oopC/main.c	/^void Set_array_t(array_t *self, size_t index, int value) {$/;"	f	typeref:typename:void
+StagesCompleted	day10_bitshifting/main.c	/^typedef struct StagesCompleted {$/;"	s	file:
+StagesCompleted_t	day10_bitshifting/main.c	/^} StagesCompleted_t;$/;"	t	typeref:struct:StagesCompleted	file:
+StrAppend	day5_cstrings/main.c	/^char *StrAppend(const char *destination, const char *source) {$/;"	f	typeref:typename:char *
+StringAppend2	day5_cstrings/stringappend.c	/^char *StringAppend2(char *src1, const char *src2) {$/;"	f	typeref:typename:char *
+StringLength	day5_cstrings/stringappend.c	/^size_t StringLength(const char *input) {$/;"	f	typeref:typename:size_t
+VECTOR_H	day2_header_sourcefile/vector.h	/^#define VECTOR_H$/;"	d
+__anon866729450108	day2_header_sourcefile/vector.h	/^typedef struct {$/;"	s
+__anon94e04b05010a	day11_unions/main.c	/^typedef union {$/;"	u	file:
+__anon94e04b050208	day11_unions/main.c	/^typedef struct {$/;"	s	file:
+__anon94e04b05030a	day11_unions/main.c	/^typedef union {$/;"	u	file:
+add	day15_voidpointer/main.c	/^int add(int a, int b) { return a + b; }$/;"	f	typeref:typename:int
+add	day16_static_dynamic_lib/src/mymath.c	/^int add(int a, int b) { return a + b; }$/;"	f	typeref:typename:int
+add	day8_functionpointer/main.c	/^int add(int a, int b) { return a + b; }$/;"	f	typeref:typename:int
+age	day01_crashcourse/struct.c	/^    int age;$/;"	m	struct:person	typeref:typename:int	file:
+allocateOnHeap	day3_heapstack/main.c	/^int *allocateOnHeap(int size) {$/;"	f	typeref:typename:int *
+array	day7_arraysnotpointer/main.c	/^typedef struct array {$/;"	s	file:
+array	day9_oopC/main.c	/^typedef struct array {$/;"	s	file:
+array_init	day7_arraysnotpointer/main.c	/^array_t *array_init(size_t size) {$/;"	f	typeref:typename:array_t *
+array_t	day7_arraysnotpointer/main.c	/^} array_t;$/;"	t	typeref:struct:array	file:
+array_t	day9_oopC/main.c	/^} array_t;$/;"	t	typeref:struct:array	file:
+c	day11_unions/main.c	/^    char c;$/;"	m	union:__anon94e04b05010a	typeref:typename:char	file:
+count_down	day01_crashcourse/recursion.c	/^void count_down(int arg) {$/;"	f	typeref:typename:void
+data	day01_crashcourse/linkedlist.c	/^    int data;$/;"	m	struct:node	typeref:typename:int	file:
+data	day4_singlelinkedlist/linkedlist.h	/^    int data;$/;"	m	struct:node	typeref:typename:int
+data	day7_arraysnotpointer/main.c	/^    int *data;$/;"	m	struct:array	typeref:typename:int *	file:
+data	day9_oopC/main.c	/^    int *data;          \/\/ heap buffer holding the elements$/;"	m	struct:array	typeref:typename:int *	file:
+destroy_array	day9_oopC/main.c	/^void destroy_array(array_t *self) {$/;"	f	typeref:typename:void
+elements	day11_unions/main.c	/^    float elements[16];$/;"	m	union:__anon94e04b05030a	typeref:typename:float[16]	file:
+example_t	day11_unions/main.c	/^} example_t;$/;"	t	typeref:union:__anon94e04b05010a	file:
+feb	day13_enums/main.c	/^enum months { jan = 1, feb = 2 };$/;"	e	enum:months	file:
+format_st	day01_crashcourse/struct.c	/^void format_st(person_t *p_struct) {$/;"	f	typeref:typename:void
+freeArray	day7_arraysnotpointer/main.c	/^void freeArray(array_t *myArray) {$/;"	f	typeref:typename:void
+fri	day13_enums/main.c	/^enum weekdays { mon, tues, wed, thurs, fri, sat, sun };$/;"	e	enum:weekdays	file:
+function	day14_static_objdump/main.c	/^int function() {$/;"	f	typeref:typename:int
+global	day14_static_objdump/main.c	/^static int global = 100;$/;"	v	typeref:typename:int	file:
+grade	day01_crashcourse/struct.c	/^    char grade;$/;"	m	struct:person	typeref:typename:char	file:
+head	day4_singlelinkedlist/linkedlist.h	/^    node_t *head;$/;"	m	struct:linkedlist	typeref:typename:node_t *
+i	day11_unions/main.c	/^    int i;$/;"	m	union:__anon94e04b05010a	typeref:typename:int	file:
+id	day01_crashcourse/struct.c	/^    int id;$/;"	m	struct:person	typeref:typename:int	file:
+jan	day13_enums/main.c	/^enum months { jan = 1, feb = 2 };$/;"	e	enum:months	file:
+l	day11_unions/main.c	/^    long long l;$/;"	m	union:__anon94e04b05010a	typeref:typename:long long	file:
+level1Completed	day10_bitshifting/main.c	/^    char level1Completed : 1;$/;"	m	struct:StagesCompleted	typeref:typename:char:1	file:
+level2Completed	day10_bitshifting/main.c	/^    char level2Completed : 1;$/;"	m	struct:StagesCompleted	typeref:typename:char:1	file:
+level3Completed	day10_bitshifting/main.c	/^    char level3Completed : 1;$/;"	m	struct:StagesCompleted	typeref:typename:char:1	file:
+level4Completed	day10_bitshifting/main.c	/^    char level4Completed : 1;$/;"	m	struct:StagesCompleted	typeref:typename:char:1	file:
+level5Completed	day10_bitshifting/main.c	/^    char level5Completed : 1;$/;"	m	struct:StagesCompleted	typeref:typename:char:1	file:
+level6Completed	day10_bitshifting/main.c	/^    char level6Completed : 1;$/;"	m	struct:StagesCompleted	typeref:typename:char:1	file:
+level7Completed	day10_bitshifting/main.c	/^    char level7Completed : 1;$/;"	m	struct:StagesCompleted	typeref:typename:char:1	file:
+level8Completed	day10_bitshifting/main.c	/^    char level8Completed : 1;$/;"	m	struct:StagesCompleted	typeref:typename:char:1	file:
+linkedlist	day4_singlelinkedlist/linkedlist.h	/^typedef struct linkedlist {$/;"	s
+linkedlist_t	day4_singlelinkedlist/linkedlist.h	/^} linkedlist_t;$/;"	t	typeref:struct:linkedlist
+main	day01_crashcourse/linkedlist.c	/^int main(void) {$/;"	f	typeref:typename:int
+main	day01_crashcourse/main_01.c	/^int main(void) {}$/;"	f	typeref:typename:int
+main	day01_crashcourse/memalloc.c	/^int main(void) {$/;"	f	typeref:typename:int
+main	day01_crashcourse/pointer.c	/^int main(void) {$/;"	f	typeref:typename:int
+main	day01_crashcourse/recursion.c	/^int main(void) {$/;"	f	typeref:typename:int
+main	day01_crashcourse/struct.c	/^int main(void) {$/;"	f	typeref:typename:int
+main	day10_bitshifting/main.c	/^int main() {$/;"	f	typeref:typename:int
+main	day11_unions/main.c	/^int main() {$/;"	f	typeref:typename:int
+main	day12_floats/main.c	/^int main() {$/;"	f	typeref:typename:int
+main	day13_enums/main.c	/^int main() {$/;"	f	typeref:typename:int
+main	day14_static_objdump/main.c	/^int main() {$/;"	f	typeref:typename:int
+main	day15_voidpointer/main.c	/^int main() {$/;"	f	typeref:typename:int
+main	day16_static_dynamic_lib/src/main.c	/^int main() {$/;"	f	typeref:typename:int
+main	day2_header_sourcefile/main.c	/^int main(void) {$/;"	f	typeref:typename:int
+main	day3_heapstack/main.c	/^int main(void) {$/;"	f	typeref:typename:int
+main	day4_singlelinkedlist/main.c	/^int main() {$/;"	f	typeref:typename:int
+main	day5_cstrings/main.c	/^int main(void) {$/;"	f	typeref:typename:int
+main	day5_cstrings/stringappend.c	/^int main(void) {$/;"	f	typeref:typename:int
+main	day6_argcchar/imple.c	/^int main(int argc, char **argv) {$/;"	f	typeref:typename:int
+main	day6_argcchar/imple2.c	/^int main(int argc, char **argv) {$/;"	f	typeref:typename:int
+main	day6_argcchar/main.c	/^int main(int argc, char **argv) {$/;"	f	typeref:typename:int
+main	day7_arraysnotpointer/main.c	/^int main() {$/;"	f	typeref:typename:int
+main	day7_arraysnotpointer/twod.c	/^int main() {$/;"	f	typeref:typename:int
+main	day8_functionpointer/main.c	/^int main(void) {$/;"	f	typeref:typename:int
+main	day9_oopC/main.c	/^int main(void) {$/;"	f	typeref:typename:int
+make_array	day9_oopC/main.c	/^array_t *make_array(size_t capacity) {$/;"	f	typeref:typename:array_t *
+matrix_t	day11_unions/main.c	/^} matrix_t;$/;"	t	typeref:union:__anon94e04b05030a	file:
+mon	day13_enums/main.c	/^enum weekdays { mon, tues, wed, thurs, fri, sat, sun };$/;"	e	enum:weekdays	file:
+months	day13_enums/main.c	/^enum months { jan = 1, feb = 2 };$/;"	g	file:
+mult	day16_static_dynamic_lib/src/mymath2.c	/^int mult(int a, int b) { return a * b; }$/;"	f	typeref:typename:int
+multiply	day8_functionpointer/main.c	/^int multiply(int a, int b) { return a * b; }$/;"	f	typeref:typename:int
+next	day01_crashcourse/linkedlist.c	/^    struct node *next;$/;"	m	struct:node	typeref:struct:node *	file:
+next	day4_singlelinkedlist/linkedlist.h	/^    struct node *next;$/;"	m	struct:node	typeref:struct:node *
+node	day01_crashcourse/linkedlist.c	/^typedef struct node {$/;"	s	file:
+node	day4_singlelinkedlist/linkedlist.h	/^typedef struct node {$/;"	s
+node_t	day01_crashcourse/linkedlist.c	/^} node_t;$/;"	t	typeref:struct:node	file:
+node_t	day4_singlelinkedlist/linkedlist.h	/^} node_t;$/;"	t	typeref:struct:node
+parse_number	day6_argcchar/imple2.c	/^int parse_number(const char *input, long *number) {$/;"	f	typeref:typename:int
+person	day01_crashcourse/struct.c	/^typedef struct person {$/;"	s	file:
+person_t	day01_crashcourse/struct.c	/^} person_t;$/;"	t	typeref:struct:person	file:
+pfnGet	day9_oopC/main.c	/^    int (*pfnGet)(const struct array *, size_t);$/;"	m	struct:array	typeref:typename:int (*)(const struct array *,size_t)	file:
+pfnSet	day9_oopC/main.c	/^    void (*pfnSet)(struct array *, size_t, int);$/;"	m	struct:array	typeref:typename:void (*)(struct array *,size_t,int)	file:
+print	day15_voidpointer/main.c	/^void print() { printf("hello world\\n"); }$/;"	f	typeref:typename:void
+print2DArrayWithPointer	day7_arraysnotpointer/twod.c	/^void print2DArrayWithPointer(int *array, int rows, int cols) {$/;"	f	typeref:typename:void
+printArray	day7_arraysnotpointer/main.c	/^void printArray(array_t *myArray) {$/;"	f	typeref:typename:void
+printArrayNormally	day7_arraysnotpointer/main.c	/^void printArrayNormally(int array[]) {$/;"	f	typeref:typename:void
+return42	day15_voidpointer/main.c	/^int return42() { return 42; }$/;"	f	typeref:typename:int
+rows	day11_unions/main.c	/^    vec4_t rows[4];$/;"	m	union:__anon94e04b05030a	typeref:typename:vec4_t[4]	file:
+sat	day13_enums/main.c	/^enum weekdays { mon, tues, wed, thurs, fri, sat, sun };$/;"	e	enum:weekdays	file:
+self	day9_oopC/main.c	/^    struct array *self; \/\/ called "this" in other languages$/;"	m	struct:array	typeref:struct:array *	file:
+size	day7_arraysnotpointer/main.c	/^    size_t size;$/;"	m	struct:array	typeref:typename:size_t	file:
+size	day9_oopC/main.c	/^    size_t size;        \/\/ number of elements in data$/;"	m	struct:array	typeref:typename:size_t	file:
+str_len	day5_cstrings/main.c	/^size_t str_len(const char *input) {$/;"	f	typeref:typename:size_t
+subtract	day8_functionpointer/main.c	/^int subtract(int a, int b) { return a - b; }$/;"	f	typeref:typename:int
+sun	day13_enums/main.c	/^enum weekdays { mon, tues, wed, thurs, fri, sat, sun };$/;"	e	enum:weekdays	file:
+thurs	day13_enums/main.c	/^enum weekdays { mon, tues, wed, thurs, fri, sat, sun };$/;"	e	enum:weekdays	file:
+tues	day13_enums/main.c	/^enum weekdays { mon, tues, wed, thurs, fri, sat, sun };$/;"	e	enum:weekdays	file:
+unitTest	day4_singlelinkedlist/main.c	/^void unitTest() {$/;"	f	typeref:typename:void
+unitTest2	day4_singlelinkedlist/main.c	/^void unitTest2() {$/;"	f	typeref:typename:void
+vec4_t	day11_unions/main.c	/^} vec4_t;$/;"	t	typeref:struct:__anon94e04b050208	file:
+vector_h	day2_header_sourcefile/vector.h	/^} vector_h;$/;"	t	typeref:struct:__anon866729450108
+w	day11_unions/main.c	/^    float x, y, z, w;$/;"	m	struct:__anon94e04b050208	typeref:typename:float	file:
+wed	day13_enums/main.c	/^enum weekdays { mon, tues, wed, thurs, fri, sat, sun };$/;"	e	enum:weekdays	file:
+weekdays	day13_enums/main.c	/^enum weekdays { mon, tues, wed, thurs, fri, sat, sun };$/;"	g	file:
+x	day11_unions/main.c	/^    float x, y, z, w;$/;"	m	struct:__anon94e04b050208	typeref:typename:float	file:
+x	day2_header_sourcefile/vector.h	/^    float x;$/;"	m	struct:__anon866729450108	typeref:typename:float
+y	day11_unions/main.c	/^    float x, y, z, w;$/;"	m	struct:__anon94e04b050208	typeref:typename:float	file:
+y	day2_header_sourcefile/vector.h	/^    float y;$/;"	m	struct:__anon866729450108	typeref:typename:float
+z	day11_unions/main.c	/^    float x, y, z, w;$/;"	m	struct:__anon94e04b050208	typeref:typename:float	file:

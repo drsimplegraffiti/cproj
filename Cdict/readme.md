@@ -1,82 +1,87 @@
 Dry run first to see what it would delete before actually deleting:
+
 ```bash
 find . -maxdepth 1 -type f ! -name "*.*"
 ```
 
 delete
+
 ```bash
 find . -maxdepth 1 -type f ! -name "*.*" -delete
 ```
 
-
 ### Resources
+
 1. man pages — fastest, right in your terminal
+
 ```bash
 man fgets        # full docs for fgets
 man strchr       # any function
 man 3 printf     # section 3 = C standard library functions
 ```
+
 2. cppreference.com — best online reference
-https://en.cppreference.com/w/c
-Has every C function with signature, description, parameters, return value, and examples. Just search fgets in the search bar.
+   https://en.cppreference.com/w/c
+   Has every C function with signature, description, parameters, return value, and examples. Just search fgets in the search bar.
 
 3. man pages inside Neovim directly
+
 ```bash
 :Man fgets
 :Man 3 fgets
 :Man 3 printf
 
 ```
+
 4. GNU C Library docs
-https://www.gnu.org/software/libc/manual/html_node/
-More detailed than man pages, explains behaviour edge cases.
+   https://www.gnu.org/software/libc/manual/html_node/
+   More detailed than man pages, explains behaviour edge cases.
 
 find /usr/include -name "unistd.h"
+
 ```bash
 :e /usr/include/unistd.h
 ```
 
 5. :Man intro
 6. For keywords
-https://cppreference.com/c/language/extern
+   https://cppreference.com/c/language/extern
 
 7. tldr pages — community examples, often clearer than man pages
-    tldr fgets
-(install via: sudo apt install tldr)
+   tldr fgets
+   (install via: sudo apt install tldr)
 
-    8. info pages — more detailed than man, hyperlinked sections
-    info libc
-    info "(libc) Line Input"
+   8. info pages — more detailed than man, hyperlinked sections
+      info libc
+      info "(libc) Line Input"
 
-    9. clangd / LSP in Neovim — hover and go-to-definition
-    - Hover over a function (e.g. fgets) shows its signature/docs
-    - gd jumps to the header declaration in /usr/include
+   9. clangd / LSP in Neovim — hover and go-to-definition
+   - Hover over a function (e.g. fgets) shows its signature/docs
+   - gd jumps to the header declaration in /usr/include
+   10. Read the actual glibc source
+       https://sourceware.org/git/?p=glibc.git;a=tree
+       or clone it locally to see real implementations
 
-    10. Read the actual glibc source
-    https://sourceware.org/git/?p=glibc.git;a=tree
-    or clone it locally to see real implementations
+   11. cdecl.org — decode confusing declarations
+       https://cdecl.org
+       e.g. paste "char *(*foo)(int)" and it explains it in English
 
-    11. cdecl.org — decode confusing declarations
-    https://cdecl.org
-    e.g. paste "char *(*foo)(int)" and it explains it in English
+   12. Compiler Explorer (godbolt.org) — see what a function compiles to
+       https://godbolt.org
+       Great for understanding low-level behavior of stdlib calls
 
-    12. Compiler Explorer (godbolt.org) — see what a function compiles to
-    https://godbolt.org
-    Great for understanding low-level behavior of stdlib calls
+   13. Books for deep examples
+   - "The C Programming Language" (K&R) — classic, terse, example-driven
+   - "Modern C" by Jens Gustedt (free PDF) — more modern explanations
+   - "Beej's Guide to C" — free, very example-heavy
+     https://beej.us/guide/bgc/
+     https://beej.us/guide/bgc/html/split/
 
-    13. Books for deep examples
-    - "The C Programming Language" (K&R) — classic, terse, example-driven
-    - "Modern C" by Jens Gustedt (free PDF) — more modern explanations
-    - "Beej's Guide to C" — free, very example-heavy
-    https://beej.us/guide/bgc/
-https://beej.us/guide/bgc/html/split/
-
-14. GDB to step through stdlib calls live
-gdb ./a.out
-break fgets
-run
-(lets you inspect what's actually happening at runtime)
-
+8. GDB to step through stdlib calls live
+   gdb ./a.out
+   break fgets
+   run
+   (lets you inspect what's actually happening at runtime)
 
 //# is called Octothorpe
 
@@ -85,10 +90,12 @@ You can force GCC to use one of these standards with the -std= command line argu
 gcc -std=c11 -pedantic foo.c
 gcc -Wall -Wextra -std=c23 -pedantic foo.c
 or
-gcc -Wall -Wextra -std=c2x -pedantic sandbox_02.c -o main                                                                                         system
+gcc -Wall -Wextra -std=c2x -pedantic sandbox_02.c -o main  system
 
 ### void functions
+
 Means functions accepts no argument
+
 ```c
 #include <stdio.h>
 
@@ -98,8 +105,8 @@ int main(void){
 }
 ```
 
-
 ### Pass by reference vs Pass by Value
+
 ```c
 
 #include <stdio.h>
@@ -128,8 +135,8 @@ int main(void) {
 }
 ```
 
-
 ### Pointer
+
 ```c
 
 #include <stdio.h>
@@ -200,7 +207,8 @@ int main(void) {
 }
 ```
 
-### Arrays 
+### Arrays
+
 ```c
 
 #include <stdio.h>
@@ -283,8 +291,8 @@ int main(void) {
 }
 ```
 
-
 ### Strings
+
 ```c
 #include <stdio.h>
 #include <string.h>
@@ -348,6 +356,7 @@ int main(void) {
 ```
 
 ### Str copy
+
 ```c
 #include <stdio.h>
 #include <string.h>
@@ -365,8 +374,8 @@ int main(void) {
 }
 ```
 
-
 ### Struct
+
 ```c
 #include <stdio.h>
 #include <string.h>
@@ -397,8 +406,8 @@ int main(void) {
 }
 ```
 
-
 ### Cat
+
 ```c
 
 #include <ctype.h>
@@ -640,8 +649,8 @@ int main(int argc, char **argv) {
 }
 ```
 
-
 ### fscanf
+
 ```c
 #include <stdio.h>
 
@@ -664,8 +673,8 @@ int main(void) {
 }
 ```
 
-
 ### Struct
+
 ```c
 
 #include <stdio.h>
@@ -700,8 +709,8 @@ int main() {
 }
 ```
 
-
 ### Array and pointer
+
 ```c
 #include <stdio.h>
 
@@ -732,6 +741,7 @@ int main(void)
 ```
 
 #### Arrays and pointer
+
 ```c
 
 #include <stdio.h>
@@ -769,6 +779,7 @@ int main() {
 ```
 
 ### Array pointers and function call
+
 ```c
 #include <stdio.h>
 
@@ -791,12 +802,15 @@ int main(void) {
 ```
 
 ### Memcpy
+
 memcpy() is a C standard library function used to copy raw bytes from one memory location to another.
 
 Its prototype is:
+
 ```bash
 void *memcpy(void *dest, const void *src, size_t n);
 ```
+
 Parameters:
 
 - dest → destination memory address
@@ -804,6 +818,7 @@ Parameters:
 - n → number of bytes to copy
 
 NOTE: though strcpy() is more appropriate for strings
+
 ```c
 #include <stdio.h>
 #include <string.h>
@@ -846,6 +861,7 @@ int main(void)
 ```
 
 ### memcpy ints
+
 ```c
 #include <stdio.h>
 #include <string.h>
@@ -1067,6 +1083,7 @@ You know it points somewhere, but before opening it, you must tell the compiler 
 That's why `void *` is often called a **generic pointer**.
 
 ### Allocation malloc
+
 ```c
 #include <stdio.h>
 #include <stdlib.h>
@@ -1091,6 +1108,7 @@ int main(void) {
 ```
 
 ### Allocating and Error Checking at the same time
+
 ```c
 int *x;
 
@@ -1101,6 +1119,7 @@ if ((x = malloc(sizeof(int) * 10)) == NULL) {
 ```
 
 ### Allocate dynamic ints
+
 ```c
 
 #include <stdio.h>
@@ -1125,6 +1144,7 @@ int main(void)
 ```
 
 #### Realloc
+
 ```c
 #include <stdio.h>
 #include <stdlib.h>
@@ -1163,8 +1183,8 @@ int main(void)
 }
 ```
 
+### Signed and unsigned
 
-### Signed and unsigned 
 ```c
 int a;           // signed
 signed int a;    // signed
@@ -1188,8 +1208,8 @@ int main(void) {
 }
 ```
 
-
 ### Char is lowkey an int
+
 ```c
 #include <stdio.h>
 
@@ -1202,7 +1222,7 @@ int main(void) {
     printf("%d\n", a + b); // 30!
 
     char e = 10;
-    char f = 'B'; // ASCII value 66. 
+    char f = 'B'; // ASCII value 66.
                   // the character constant will be converted to a char whose value is the same as the ASCII value of the character.
 
     printf("%d\n", e + f); // 76!
@@ -1210,6 +1230,7 @@ int main(void) {
 ```
 
 ### number variants
+
 ```c
 
 | Type                 | Minimum Bytes | Minimum Value        | Maximum Value        |
@@ -1356,9 +1377,10 @@ int main(void)
 
 ```
 
-
 ### Type conversion
+
 Numeric Value to String
+
 ```c
 #include <stdio.h>
 
@@ -1377,12 +1399,13 @@ int main(void)
 ```
 
 ### String to Numeric Value
+
 the atoi (pronounced a-to-i) family and the strtol (stir-to-long) family.
-Function 	Description
-atoi 	String to int
-atof 	String to float
-atol 	String to long int
-atoll 	String to long long int
+Function Description
+atoi String to int
+atof String to float
+atol String to long int
+atoll String to long long int
 
 ```c
 
@@ -1400,14 +1423,14 @@ int main(void)
 }
 ```
 
-Function 	Description
-strtol 	String to long int
-strtoll 	String to long long int
-strtoul 	String to unsigned long int
-strtoull 	String to unsigned long long int
-strtof 	String to float
-strtod 	String to double
-strtold 	String to long double
+Function Description
+strtol String to long int
+strtoll String to long long int
+strtoul String to unsigned long int
+strtoull String to unsigned long long int
+strtof String to float
+strtod String to double
+strtold String to long double
 
 ```c
 #include <stdio.h>
@@ -1455,6 +1478,7 @@ int main(void)
 
 But what if nothing goes wrong? In that case, badchar will point to the NUL
 terminator at the end of the string. So we can test for it:
+
 ```c
 #include <stdio.h>
 #include <stdlib.h>
@@ -1479,8 +1503,8 @@ int main(void)
 }
 ```
 
-
 ### Char conversion
+
 ```c
 
 #include <stdio.h>
@@ -1501,8 +1525,8 @@ int main(void) {
 }
 ```
 
-
 ### void conversion
+
 ```c
 
 int main(){
@@ -1516,9 +1540,9 @@ int main(){
 }
 ```
 
-
 ### Type qualifier
-These allows us to declare constant values 
+
+These allows us to declare constant values
 
 ```c
 
@@ -1569,7 +1593,6 @@ int main() {
 }
 ```
 
-
 ### restrict in C (TL;DR)
 
 `restrict` is a pointer qualifier that tells the compiler:
@@ -1577,9 +1600,11 @@ int main() {
 > This pointer is the **only way** to access the memory it points to (for its lifetime).
 
 ## Why it exists
+
 It removes the compiler’s need to assume pointer aliasing, enabling better optimizations.
 
 ## Example
+
 ```c
 void copy(int *restrict dst, int *restrict src, int n) {
     for (int i = 0; i < n; i++) {
@@ -1606,10 +1631,12 @@ More efficient generated code
 ## Type Qualifiers
 
 ### const
+
 - Makes a variable read-only (cannot be modified after initialization).
 - Common in function parameters to guarantee no modification.
 
 #### With pointers
+
 - `const int *p` / `int const *p` → pointer to **read-only data**
 - `int *const p` → **constant pointer** (cannot change address)
 - `const int *const p` → both pointer and data are read-only
@@ -1619,10 +1646,12 @@ More efficient generated code
 ---
 
 ### restrict
+
 - Compiler hint: this pointer is the **only way to access the pointed memory**
 - No aliasing allowed with other pointers
 
 Benefits:
+
 - Enables aggressive optimizations (vectorization, caching in registers)
 
 ⚠️ If violated → **undefined behavior**
@@ -1630,16 +1659,19 @@ Benefits:
 ---
 
 ### volatile
+
 - Value may change outside program control (hardware, interrupts, etc.)
 - Forces compiler to always reload from memory
 
 Use cases:
+
 - Hardware registers
 - Memory-mapped IO
 
 ---
 
 ### _Atomic
+
 - Used for thread-safe atomic operations
 - Avoids race conditions (covered in atomics/multithreading topics)
 
@@ -1648,6 +1680,7 @@ Use cases:
 ## Storage-Class Specifiers
 
 ### auto
+
 - Default for local variables
 - Automatic storage duration (created on scope entry, destroyed on exit)
 - Must be initialized manually (otherwise garbage value)
@@ -1655,16 +1688,20 @@ Use cases:
 ---
 
 ### static
+
 #### Block scope
+
 - Variable retains value between function calls
 - Initialized once (defaults to 0 if not set)
 
 #### File scope
+
 - Limits visibility to current source file (internal linkage)
 
 ---
 
 ### extern
+
 - Refers to a variable defined in another file
 - Enables cross-file global access
 
@@ -1673,21 +1710,23 @@ Use cases:
 ---
 
 ### register
+
 - Hint to store variable in CPU register for speed
 - Compiler may ignore it
 
 Restrictions:
+
 - Cannot take address (`&variable`)
 - Often obsolete in modern compilers
 
 ---
 
 ### _Thread_local
+
 - Each thread gets its own independent copy of the variable
 - Prevents race conditions on shared state
 
 Alias: `thread_local` (from `<threads.h>`)
-
 
 # C Type Qualifiers & Storage-Class Specifiers (with Examples)
 
@@ -1703,6 +1742,7 @@ void foo(const int x) {
 ```
 
 ### const with pointers
+
 ```c
 const int *p = &x;   // data is const
 p++;                 // OK
@@ -1716,6 +1756,7 @@ const int *const r = &x; // both const
 ```
 
 ### restrict
+
 ```c
 void copy(int *restrict dst, int *restrict src, int n) {
     for (int i = 0; i < n; i++) {
@@ -1732,8 +1773,8 @@ int main() {
 }
 ```
 
-
 ### volatile
+
 ```c
 volatile int *p;
 
@@ -1744,6 +1785,7 @@ while (*p == 0) {
 ```
 
 ### auto
+
 ```c
 void f() {
     int x = 10;   // auto (implicit)
@@ -1752,6 +1794,7 @@ void f() {
 ```
 
 ### static: block scope (persists across calls)
+
 ```c
 void counter() {
     static int count = 0;
@@ -1761,16 +1804,21 @@ void counter() {
 ```
 
 ### file scope (hidden from other files)
+
 ```c
 static int secret = 42;
 ```
 
 ### extern
+
 - file1.c
+
 ```c
 int a = 10;
 ```
+
 - file2.c
+
 ```c
 extern int a;
 
@@ -1780,6 +1828,7 @@ int main() {
 ```
 
 ### register
+
 ```c
 int main() {
     register int i;
@@ -1793,10 +1842,10 @@ int main() {
 
 ```
 
-
 # Compiling with Object Files (TL;DR)
 
 ## What are Object Files?
+
 - Intermediate compiled files containing machine code.
 - Not yet executable until linked together.
 - Extensions:
@@ -1825,9 +1874,11 @@ gcc -o app foo.c bar.c
 ## Why Use Object Files?
 
 For small projects:
+
 - Compile and link in one command.
 
 For large projects:
+
 - Compiling source files is slow.
 - Linking object files is fast.
 
@@ -1874,8 +1925,8 @@ executable
 
 Object files allow incremental builds: recompile only changed files, then relink.
 
-
 #### argv and argc
+
 ```c
 #include <stdio.h>
 #include <stdlib.h>
@@ -1896,8 +1947,8 @@ int main(int argc, char **argv)
 
 ```
 
-
 ### unusued variables
+
 ```c
 
 #include <stdio.h>
@@ -1921,6 +1972,7 @@ int main(int argc, char **argv) {
 ```
 
 ### EXIT STATUS
+
 ```c
 #include <stdio.h>
 #include <stdlib.h>
@@ -1937,7 +1989,9 @@ int main(int argc, char **argv)
     return 0;  // same as EXIT_SUCCESS, everything was good.
 }
 ```
+
 Ex2
+
 ```c
 #include <stdio.h>
 #include <stdlib.h>
@@ -1964,8 +2018,8 @@ int main(int argc, char **argv) {
 }
 ```
 
-
 ### Get ENV
+
 ```c
 #include <stdio.h>
 #include <stdlib.h>
@@ -1985,8 +2039,8 @@ int main(void)
 }
 ```
 
-
 ### Unix-like Alternative Environment Variables
+
 ```c
 #include <stdio.h>
 
@@ -2005,8 +2059,8 @@ int main(void)
 }
 ```
 
-
 ### Environment variable
+
 ```c
 #include <stdio.h>
 
@@ -2026,6 +2080,7 @@ int main(int argc, char **argv, char **env)  // <-- env!
 ```
 
 ### Suppress unused variables
+
 ```c
 
 #include <stdio.h>
@@ -2038,8 +2093,8 @@ int main(){
 
 ```
 
-
 ### macro
+
 ```c
 
 
@@ -2057,7 +2112,9 @@ int main(void) {
     printf("OK!\n");
 }
 ```
+
 Negate it
+
 ```c
 #ifdef EXTRA_HAPPY
     printf("I'm extra happy!\n");
@@ -2069,6 +2126,7 @@ Negate it
 ```
 
 ### elif mode
+
 ```c
 #include <stdio.h>
 #define MODE_1
@@ -2087,8 +2145,8 @@ int main(void) {
 }
 ```
 
-
 ### General conditional
+
 ```c
 #include <stdio.h>
 
@@ -2109,9 +2167,9 @@ int main(void)
 }
 ```
 
-
 One hackish thing this is used for is to comment out large numbers of lines quickly129.
 If you put an #if 0 (“if false”) at the front of the block to be commented out and an #endif at the end, you can get this effect:
+
 ```c
 
 #include <stdio.h>
@@ -2127,7 +2185,9 @@ int main(void) {
 ```
 
 ### Losing a Macro: #undef
+
 If you’ve defined something but you don’t need it any longer, you can undefine it with #undef.
+
 ```c
 
 #include <stdio.h>
@@ -2148,19 +2208,19 @@ int main(void)
 }
 ```
 
-
 ### Built-in Macros
+
 These are all defined:
 
-Macro 	Description
-__DATE__ 	The date of compilation—like when you’re compiling this file—in Mmm dd yyyy format
-__TIME__ 	The time of compilation in hh:mm:ss format
-__FILE__ 	A string containing this file’s name
-__LINE__ 	The line number of the file this macro appears on
-__func__ 	The name of the function this appears in, as a string130
-__STDC__ 	Defined with 1 if this is a standard C compiler
-__STDC_HOSTED__ 	This will be 1 if the compiler is a hosted implementation131, otherwise 0
-__STDC_VERSION__ 	This version of C, a constant long int in the form yyyymmL, e.g. 201710L
+Macro Description
+**DATE** The date of compilation—like when you’re compiling this file—in Mmm dd yyyy format
+**TIME** The time of compilation in hh:mm:ss format
+**FILE** A string containing this file’s name
+**LINE** The line number of the file this macro appears on
+**func** The name of the function this appears in, as a string130
+**STDC** Defined with 1 if this is a standard C compiler
+**STDC_HOSTED** This will be 1 if the compiler is a hosted implementation131, otherwise 0
+**STDC_VERSION** This version of C, a constant long int in the form yyyymmL, e.g. 201710L
 
 ```c
 #include <stdio.h>
@@ -2176,6 +2236,7 @@ int main(void)
 ```
 
 Response:
+
 ```
 
 This function: main
@@ -2185,8 +2246,8 @@ Compiled on: Jun 19 2026 09:33:12
 C Version: 201710
 ```
 
-
 ### Macros with One Argument
+
 ```c
 #include <stdio.h>
 
@@ -2199,7 +2260,6 @@ int main(void)
     printf("%d\n", SQR(3 + 4));  // now 49
 }
 ```
-
 
 ```c
 #include <stdio.h>
@@ -2216,8 +2276,8 @@ int main(void)
 }
 ```
 
-
 ### Macros with Variable Arguments
+
 ```c
 #include <stdio.h>
 
@@ -2232,8 +2292,8 @@ int main(void)
 }
 ```
 
-
 ### Macros with Variable Arguments
+
 ```c
 #include <stdio.h>
 
@@ -2247,9 +2307,9 @@ int main(void)
     printf("%d %f %s %d\n", X(5, 4, 3.14, "Hi!", 12));
 }
 ```
-
 
 ### Concatenation
+
 ```c
 #include <stdio.h>
 
@@ -2263,6 +2323,7 @@ int main(void) {
 ```
 
 ### stringifiaction
+
 ```c
 #include <stdio.h>
 
@@ -2283,6 +2344,7 @@ printf("%s\n", STR(3.14159));
 ```
 
 ### Multi line macro
+
 ```c
 
 #include <stdio.h>
@@ -2299,7 +2361,6 @@ int main(void)
     PRINT_NUMS_TO_PRODUCT(2, 4);  // Outputs numbers from 0 to 7
 }
 ```
-
 
 ```c
 
@@ -2329,8 +2390,8 @@ int main(void) {
 }
 ```
 
-
 ### Error macro
+
 ```c
 #include <stdio.h>
 #include <stdlib.h>
@@ -2344,6 +2405,7 @@ int main(void) {
 ```
 
 ### Pragma
+
 ```c
 
 #include <stdio.h>
@@ -2358,12 +2420,14 @@ int main(void) {
     }
 }
 ```
-Run: 
-```bash
- gcc sandbox_02.c -Wall -Wextra -g -fopenmp  && ./a.out 
- ```
-Without -fopenmp, gcc just ignores the pragma and runs it as a normal single-threaded loop.
 
+Run:
+
+```bash
+ gcc sandbox_02.c -Wall -Wextra -g -fopenmp  && ./a.out
+```
+
+Without -fopenmp, gcc just ignores the pragma and runs it as a normal single-threaded loop.
 
 ```c
 #include <stdio.h>
@@ -2458,6 +2522,7 @@ int main(void) {
 ```
 
 ### Pass struct to a function
+
 ```c
 #include <stdio.h>
 
@@ -2479,6 +2544,7 @@ int main(void)
 ```
 
 ### _Bool types
+
 ```c
 
 #include <stdio.h>
@@ -2491,6 +2557,7 @@ int main(void) {
 ```
 
 ### Complex type
+
 ```c
 
 #include <complex.h>
@@ -2506,6 +2573,7 @@ int main(void) {
 ```
 
 ### Complex type
+
 ```c
 
 #include <complex.h>
@@ -2520,8 +2588,8 @@ int main(void) {
 }
 ```
 
-
 ### enums
+
 ```c
 #include <complex.h>
 #include <stdio.h>
@@ -2542,9 +2610,8 @@ int main(void) {
 }
 ```
 
-
-
 ### compound literal
+
 ```c
 #include <stdio.h>
 
@@ -2566,6 +2633,7 @@ int main(void)
 ```
 
 ### Typedef
+
 ```c
 #include <stdio.h>
 
@@ -2579,8 +2647,8 @@ int main(void)
 }
 ```
 
+###
 
-### 
 ```c
 const int a;        // a is a constant int — cannot be reassigned
 const int *p;        // p is a pointer to a const int — *p is read-only, p itself can change
@@ -2596,6 +2664,7 @@ atomic_int a;          // a's reads/writes are atomic — safe across threads wi
 ```
 
 ### variadic function
+
 ```c
 
 #include <stdio.h>
@@ -2636,8 +2705,8 @@ int main(void) {
 }
 ```
 
-
 ### assert
+
 ```c
 
 // <assert.h> Runtime and Compile-time Diagnostics
@@ -2661,7 +2730,6 @@ int main(void) {
 }
 ```
 
-
 ```c
 #include <stdio.h>
 #include <assert.h>
@@ -2679,8 +2747,7 @@ int main(void)
 }
 ```
 
-
-### Complex 
+### Complex
 
 ```c
 
@@ -2747,6 +2814,7 @@ int main(void)
 ```
 
 ### C programming
+
 ```c
 #include <ctype.h>
 #include <stdio.h>
@@ -2888,7 +2956,7 @@ int main(void) {
     errno = 0; // Make sure this is clear before the call
 
     // x = acos(2.0); // Invalid argument to acos()
-    // acos() requires its argument to be in the range [-1.0, 1.0] 
+    // acos() requires its argument to be in the range [-1.0, 1.0]
     x = acos(0.5); // valid: acos(0.5) ≈ 1.047198 (radians, = 60°)
 
     if (errno == EDOM)
@@ -2901,7 +2969,6 @@ int main(void) {
 
 // gcc -std=c11 sandbox_02.c -lm -o main
 ```
-
 
 ```c
 #include <stdio.h>
@@ -2926,8 +2993,8 @@ int main(void)
 }
 ```
 
-
 ### Errorno
+
 ```c
 #include <stdio.h>
 #include <string.h>
@@ -2957,8 +3024,8 @@ int main(void)
 }
 ```
 
-
 ### <wctype.h> Wide Character Classification and Transformation
+
 ```c
 
 #include <stdio.h>   // fflush(stdout)
@@ -3001,8 +3068,8 @@ int main(void)
 }
 ```
 
-
 ### date and time
+
 ```c
 #include <stdio.h>
 #include <time.h>
@@ -3071,9 +3138,10 @@ int main(void)
 }
 ```
 
-
 ### Puts
+
 puts() is a standard library function from <stdio.h> that prints a string to stdout (the screen) and automatically adds a newline at the end.
+
 ```c
 #include <stdio.h>
 
@@ -3090,7 +3158,6 @@ int main(void) {
 ```
 
 ### <string.h> String Manipulation
-
 
 ```c
 #include <stdio.h>
@@ -3146,7 +3213,7 @@ int main(void)
 
     // --- strchr() / strrchr() / memchr(): find a char (first / last / in n bytes) ---
     char *str = "Hello, world!";
-    char *p = strchr(str, ',');               // first ',' 
+    char *p = strchr(str, ',');               // first ','
     p = strrchr(str, 'o');                    // last 'o'
     p = memchr(str, '!', strlen(str));        // ignores NUL, scans n bytes
 
@@ -3185,8 +3252,8 @@ int main(void)
 }
 ```
 
-
 ### <stdlib.h> Standard Library Functions
+
 ```c
 #include <stdio.h>
 #include <stdlib.h>
@@ -3247,7 +3314,6 @@ int main(void)
     qsort(arr, 9, sizeof(int), compar);                  // sort in place
     int
 ```
-
 
 ```c
 #include <stdio.h>
@@ -3372,6 +3438,7 @@ int main(void)
 ```
 
 ### Standard definition
+
 ```c
 #include <stdio.h>
 #include <stddef.h>
@@ -3424,8 +3491,8 @@ int main(void)
 }
 ```
 
-
 ### Setjump
+
 ```c
 #include <stdio.h>
 #include <setjmp.h>

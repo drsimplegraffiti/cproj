@@ -9,10 +9,3 @@
 !_TAG_PROGRAM_NAME	Universal Ctags	/Derived from Exuberant Ctags/
 !_TAG_PROGRAM_URL	https://ctags.io/	/official site/
 !_TAG_PROGRAM_VERSION	5.9.0	//
-STACK_SIZE	stack.c	/^#define STACK_SIZE /;"	d	file:
-is_full	stack.c	/^int is_full() {$/;"	f	typeref:typename:int
-main	stack.c	/^int main(void) {$/;"	f	typeref:typename:int
-print_stack	stack.c	/^void print_stack() {$/;"	f	typeref:typename:void
-push	stack.c	/^void push(int value) {$/;"	f	typeref:typename:void
-stack	stack.c	/^int stack[STACK_SIZE];$/;"	v	typeref:typename:int[]
-top	stack.c	/^int top = 0;$/;"	v	typeref:typename:int
